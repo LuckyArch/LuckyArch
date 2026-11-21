@@ -14,7 +14,7 @@
 <!-- Unified Status & Navigation Badges -->
 <div align="center">
   <a href="https://www.ourin.my.id">
-    <img src="https://img.shields.io/badge/Portfolio-www.ourin.my.id-6E57F7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161B22" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Komunitas-www.ourin.my.id-6E57F7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161B22" alt="Portfolio"/>
   </a>
   <img src="https://img.shields.io/github/followers/luckyarch?label=Followers&style=for-the-badge&color=38BDF8&labelColor=161B22" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/luckyarch?label=Stars&style=for-the-badge&color=F59E0B&labelColor=161B22" alt="Stars"/>
@@ -210,5 +210,4 @@ const developer = {
   <strong>Thanks for stopping by! Let's build something awesome together 🚀</strong>
   <br/><br/>
   <img src="https://img.shields.io/badge/Crafted%20with-Code%2C%20Coffee%20%26%20Sate%20%F0%9F%8D%A2-6E57F7?style=for-the-badge&labelColor=161B22" alt="Crafted with Code, Coffee and Sate"/>
-</div>e%20%F0%9F%8D%A2-6E57F7?style=for-the-badge&labelColor=161B22" alt="Crafted with Code, Coffee and Sate"/>
-</div>/div>/div>
+</div>
